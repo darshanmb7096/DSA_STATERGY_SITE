@@ -1,0 +1,245 @@
+y<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Strategy Site</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 60px 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 20px;
+            text-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .btn {
+            font-size: 1.5rem;
+            padding: 18px 40px;
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(254, 202, 87, 0.4);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(254, 202, 87, 0.6);
+            background: linear-gradient(45deg, #ff5252, #ffb300);
+        }
+
+        .btn:active {
+            transform: translateY(-2px);
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(5px);
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-content {
+            position: relative;
+            margin: 5% auto;
+            width: 90%;
+            max-width: 1200px;
+            max-height: 90%;
+            background: rgba(20, 20, 30, 0.95);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            animation: slideIn 0.4s ease;
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 20px 30px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-title {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .close {
+            font-size: 2.5rem;
+            font-weight: bold;
+            cursor: pointer;
+            color: white;
+            transition: color 0.3s;
+        }
+
+        .close:hover {
+            color: #ff6b6b;
+        }
+
+        .content-area {
+            height: 70vh;
+            padding: 30px;
+            overflow-y: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            background: rgba(0, 0, 0, 0.1);
+            color: #e0e0e0;
+        }
+
+        .content-area::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .content-area::-webkit-scrollbar-track {
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+        }
+
+        .content-area::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.3);
+            border-radius: 10px;
+        }
+
+        .content-area::-webkit-scrollbar-thumb:hover {
+            background: rgba(255,255,255,0.5);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideIn {
+            from { 
+                transform: translateY(-50px) scale(0.9);
+                opacity: 0;
+            }
+            to { 
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .btn { font-size: 1.2rem; padding: 15px 30px; }
+            .content-area { 
+                height: 60vh; 
+                font-size: 13px; 
+                padding: 20px; 
+            }
+            .modal-content { margin: 10% auto; width: 95%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 DSA Strategy</h1>
+        <p style="color: rgba(255,255,255,0.8); font-size: 1.2rem; margin-bottom: 30px;">
+            Your 6-Month Roadmap to Amazon Ready
+        </p>
+        <button class="btn" onclick="showStrategy()">
+            View Strategy
+        </button>
+    </div>
+
+    <div id="strategyModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">📚 DSA Strategy Roadmap</div>
+                <span class="close" onclick="closeModal()">&amp;times;</span>
+            </div>
+            <div id="contentArea" class="content-area">
+                Loading strategy...
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showStrategy() {
+            document.getElementById('strategyModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+            
+            fetch('DSA_STATERGY.txt')
+                .then(response => response.text())
+                .then(content => {
+                    document.getElementById('contentArea').textContent = content;
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    document.getElementById('contentArea').innerHTML = 
+                        '<div style="color: #ff6b6b; text-align: center; padding: 40px; font-family: inherit;">' +
+                        '<h3>⚠️ Loading Issue</h3>' +
+                        '<p>Open via local server for best experience:<br>' +
+                        '<code>npx serve .</code> or <code>python -m http.server 8000</code></p>' +
+                        '<p>Or drag index.html &amp; DSA_STATERGY.txt to browser together.</p>' +
+                        '</div>';
+                });
+
+        }
+
+        function closeModal() {
+            document.getElementById('strategyModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal on outside click
+        window.onclick = function(event) {
+            const modal = document.getElementById('strategyModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+
+        // Close on Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>

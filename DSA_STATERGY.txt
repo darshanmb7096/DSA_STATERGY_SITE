@@ -1,0 +1,1088 @@
+================================================================================
+         MY 6 MONTH DSA ROADMAP — FROM ZERO TO AMAZON READY
+                        Language: C++
+                     Daily Time: 30-45 mins
+                   Target: 15-20 LPA Product Companies
+================================================================================
+
+HOW TO USE THIS PLAN
+--------------------
+- Follow the daily schedule strictly, don't skip ahead
+- Each day: Learn concept (10 mins) + Solve problem (25-30 mins)
+- Every Sunday: REVISION DAY — re-solve all problems from that week
+- Mark each problem as: [SOLVED] / [HINT USED] / [SAW SOLUTION]
+- If you saw the solution — add it to "Retry List" and redo it after 3 days
+- Don't judge yourself. Just show up every day.
+
+DAILY ROUTINE (45 mins)
+------------------------
+  0-10  mins  =>  Watch concept video / read theory
+  10-35 mins  =>  Attempt problem (NO solution for first 20 mins)
+  35-45 mins  =>  Review solution / note down the pattern
+
+SUNDAY ROUTINE (2-3 hours)
+---------------------------
+  - Re-solve all 5-6 problems from the week WITHOUT looking at notes
+  - If stuck on any — add to Retry List
+  - Watch 1 concept video you felt weak on
+
+RETRY LIST (fill this as you go)
+----------------------------------
+  Problem Name | Topic | Date Added | Date Retried | Status
+  -------------|-------|------------|--------------|-------
+  (fill here)
+
+
+================================================================================
+                         MONTH 1 — ARRAYS & BASICS
+                    "You've done this before. It'll feel fast."
+================================================================================
+
+WEEK 1 — Arrays Basics
+------------------------
+
+DAY 1 (Monday)
+  Topic    : Big O Notation — Time & Space Complexity
+  Watch    : Abdul Bari "Introduction to Algorithms" on YouTube
+  Task     : Understand O(n), O(n²), O(log n), O(1) with examples
+  Problem  : No coding today. Write down complexities of: for loop, nested loop, binary search
+  Status   : [ ]
+
+DAY 2 (Tuesday)
+  Topic    : Arrays — Traversal, Insertion, Deletion
+  Problem  : Find the largest element in an array
+  Link     : https://leetcode.com/problems/find-maximum-in-mountain-array/ (easy variant)
+  Note     : Try brute force first. Then check if you can do it in O(n)
+  Status   : [ ]
+
+DAY 3 (Wednesday)
+  Topic    : Arrays — Two Sum Pattern (HashMap approach)
+  Problem  : Two Sum
+  Link     : https://leetcode.com/problems/two-sum/
+  Note     : First try O(n²) brute force. Then optimize to O(n) with hashmap.
+  Status   : [ ]
+
+DAY 4 (Thursday)
+  Topic    : Arrays — Kadane's Algorithm (Max Subarray)
+  Problem  : Maximum Subarray
+  Link     : https://leetcode.com/problems/maximum-subarray/
+  Note     : THIS IS A MUST KNOW. Kadane's is asked everywhere. Understand it deeply.
+  Status   : [ ]
+
+DAY 5 (Friday)
+  Topic    : Arrays — Moving Zeros / Rearranging
+  Problem  : Move Zeroes
+  Link     : https://leetcode.com/problems/move-zeroes/
+  Note     : Try in-place with two pointers
+  Status   : [ ]
+
+DAY 6 (Saturday)
+  Topic    : Arrays — Dutch National Flag (Sort 0s 1s 2s)
+  Problem  : Sort Colors
+  Link     : https://leetcode.com/problems/sort-colors/
+  Note     : Classic problem. Learn the 3-pointer approach.
+  Status   : [ ]
+
+DAY 7 (Sunday) — REVISION DAY
+  Revisit  : All 5 problems from this week without looking at notes
+  Bonus    : Write the logic of Kadane's in plain English in your own words
+
+
+WEEK 2 — Arrays Continued + Prefix Sum
+-----------------------------------------
+
+DAY 8
+  Topic    : Prefix Sum concept
+  Problem  : Running Sum of 1d Array
+  Link     : https://leetcode.com/problems/running-sum-of-1d-array/
+  Note     : Easiest prefix sum problem. Understand the pattern.
+  Status   : [ ]
+
+DAY 9
+  Topic    : Prefix Sum — Range Sum Query
+  Problem  : Range Sum Query - Immutable
+  Link     : https://leetcode.com/problems/range-sum-query-immutable/
+  Note     : Build prefix array, then answer queries in O(1)
+  Status   : [ ]
+
+DAY 10
+  Topic    : Arrays — Majority Element
+  Problem  : Majority Element
+  Link     : https://leetcode.com/problems/majority-element/
+  Note     : Learn Boyer-Moore Voting Algorithm. Comes up in Amazon interviews.
+  Status   : [ ]
+
+DAY 11
+  Topic    : Arrays — Best Time to Buy and Sell Stock
+  Problem  : Best Time to Buy and Sell Stock
+  Link     : https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+  Note     : Classic greedy approach. Track minimum so far.
+  Status   : [ ]
+
+DAY 12
+  Topic    : Arrays — Rotate Array
+  Problem  : Rotate Array
+  Link     : https://leetcode.com/problems/rotate-array/
+  Note     : Try the reverse trick approach — O(1) space
+  Status   : [ ]
+
+DAY 13
+  Topic    : Arrays — Container With Most Water
+  Problem  : Container With Most Water
+  Link     : https://leetcode.com/problems/container-with-most-water/
+  Note     : Two pointer approach. Don't do brute force here — learn the optimal directly.
+  Status   : [ ]
+
+DAY 14 (Sunday) — REVISION DAY
+  Revisit  : All 6 problems from week 2
+  Reflect  : Which problems did you solve without hints? Write them down. Feel good about it.
+
+
+WEEK 3 — Binary Search
+------------------------
+
+DAY 15
+  Topic    : Binary Search — Concept (MUST understand fully)
+  Watch    : Striver Binary Search playlist — video 1
+  Problem  : Binary Search (basic)
+  Link     : https://leetcode.com/problems/binary-search/
+  Note     : Understand lo, hi, mid. The while(lo <= hi) condition. Off-by-one errors.
+  Status   : [ ]
+
+DAY 16
+  Topic    : Binary Search — First and Last Position
+  Problem  : Find First and Last Position of Element in Sorted Array
+  Link     : https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
+  Note     : Run binary search twice — once for first, once for last
+  Status   : [ ]
+
+DAY 17
+  Topic    : Binary Search — Search in Rotated Array
+  Problem  : Search in Rotated Sorted Array
+  Link     : https://leetcode.com/problems/search-in-rotated-sorted-array/
+  Note     : Medium level. Take your time. Which half is sorted? Go from there.
+  Status   : [ ]
+
+DAY 18
+  Topic    : Binary Search on Answer — Concept
+  Problem  : Sqrt(x)
+  Link     : https://leetcode.com/problems/sqrtx/
+  Note     : Binary search doesn't just work on arrays — it works on answer ranges too.
+  Status   : [ ]
+
+DAY 19
+  Topic    : Binary Search — Find Peak Element
+  Problem  : Find Peak Element
+  Link     : https://leetcode.com/problems/find-peak-element/
+  Note     : The direction of the slope tells you where to search
+  Status   : [ ]
+
+DAY 20
+  Topic    : Binary Search — Koko Eating Bananas
+  Problem  : Koko Eating Bananas
+  Link     : https://leetcode.com/problems/koko-eating-bananas/
+  Note     : Classic "binary search on answer" problem. Amazon loves this.
+  Status   : [ ]
+
+DAY 21 (Sunday) — REVISION DAY
+  Revisit  : All 6 binary search problems
+  Key Q    : Can you explain binary search to someone in 2 minutes? Practice doing that.
+
+
+WEEK 4 — Strings
+------------------
+
+DAY 22
+  Topic    : Strings — Reverse, Palindrome check
+  Problem  : Valid Palindrome
+  Link     : https://leetcode.com/problems/valid-palindrome/
+  Note     : Two pointer approach on strings
+  Status   : [ ]
+
+DAY 23
+  Topic    : Strings — Anagram check
+  Problem  : Valid Anagram
+  Link     : https://leetcode.com/problems/valid-anagram/
+  Note     : Frequency counting with hashmap or sorted comparison
+  Status   : [ ]
+
+DAY 24
+  Topic    : Strings — Sliding Window intro
+  Problem  : Longest Substring Without Repeating Characters
+  Link     : https://leetcode.com/problems/longest-substring-without-repeating-characters/
+  Note     : YOUR FIRST SLIDING WINDOW PROBLEM. This pattern will repeat forever. Learn it well.
+  Status   : [ ]
+
+DAY 25
+  Topic    : Strings — Sliding Window continued
+  Problem  : Minimum Window Substring
+  Link     : https://leetcode.com/problems/minimum-window-substring/
+  Note     : Hard but important. If stuck, look at hint only. Don't rush to solution.
+  Status   : [ ]
+
+DAY 26
+  Topic    : Strings — Group Anagrams
+  Problem  : Group Anagrams
+  Link     : https://leetcode.com/problems/group-anagrams/
+  Note     : Use sorted string as hashmap key — elegant trick
+  Status   : [ ]
+
+DAY 27
+  Topic    : Strings — Longest Common Prefix
+  Problem  : Longest Common Prefix
+  Link     : https://leetcode.com/problems/longest-common-prefix/
+  Note     : Multiple approaches — vertical scan, horizontal scan, binary search
+  Status   : [ ]
+
+DAY 28 (Sunday) — REVISION DAY
+  Revisit  : All of Month 1 — pick 2 problems from each week and re-solve
+  Milestone: You just completed Month 1. You are NOT starting from zero anymore.
+
+
+================================================================================
+                    MONTH 2 — LINKED LISTS, STACKS, QUEUES, HASHMAPS
+                         "The core data structures. Build these well."
+================================================================================
+
+WEEK 5 — Linked Lists
+-----------------------
+
+DAY 29
+  Topic    : Linked List — Concept, Node structure in C++
+  Watch    : Striver LL playlist — video 1 (just theory today)
+  Task     : Write a simple linked list in C++ from scratch. Insert, print, delete.
+  Problem  : No LeetCode today. Just code a LL manually.
+  Status   : [ ]
+
+DAY 30
+  Topic    : Linked List — Reversal
+  Problem  : Reverse Linked List
+  Link     : https://leetcode.com/problems/reverse-linked-list/
+  Note     : THE most basic LL problem. Must know iterative AND recursive both.
+  Status   : [ ]
+
+DAY 31
+  Topic    : Linked List — Floyd's Cycle Detection
+  Problem  : Linked List Cycle
+  Link     : https://leetcode.com/problems/linked-list-cycle/
+  Note     : Slow and fast pointer. This pattern will come in trees too.
+  Status   : [ ]
+
+DAY 32
+  Topic    : Linked List — Middle of Linked List
+  Problem  : Middle of the Linked List
+  Link     : https://leetcode.com/problems/middle-of-the-linked-list/
+  Note     : Slow fast pointer again. Notice the pattern?
+  Status   : [ ]
+
+DAY 33
+  Topic    : Linked List — Merge Two Sorted Lists
+  Problem  : Merge Two Sorted Lists
+  Link     : https://leetcode.com/problems/merge-two-sorted-lists/
+  Note     : Dummy node trick. Used everywhere in LL problems.
+  Status   : [ ]
+
+DAY 34
+  Topic    : Linked List — Remove Nth Node from End
+  Problem  : Remove Nth Node From End of List
+  Link     : https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+  Note     : Two pointer with a gap of N. Clean problem.
+  Status   : [ ]
+
+DAY 35 (Sunday) — REVISION DAY
+  Revisit  : All LL problems this week
+  Bonus    : Can you explain slow-fast pointer in 1 minute? Practice out loud.
+
+
+WEEK 6 — Stacks & Queues
+--------------------------
+
+DAY 36
+  Topic    : Stack — Concept, push, pop, top in C++ (std::stack)
+  Problem  : Valid Parentheses
+  Link     : https://leetcode.com/problems/valid-parentheses/
+  Note     : Classic stack problem. Everyone asks this. Solve without hints first.
+  Status   : [ ]
+
+DAY 37
+  Topic    : Stack — Min Stack
+  Problem  : Min Stack
+  Link     : https://leetcode.com/problems/min-stack/
+  Note     : Two stack trick. Maintain a parallel stack for minimums.
+  Status   : [ ]
+
+DAY 38
+  Topic    : Stack — Monotonic Stack intro
+  Problem  : Daily Temperatures
+  Link     : https://leetcode.com/problems/daily-temperatures/
+  Note     : MONOTONIC STACK — this pattern is asked A LOT. Understand deeply.
+  Status   : [ ]
+
+DAY 39
+  Topic    : Stack — Next Greater Element
+  Problem  : Next Greater Element I
+  Link     : https://leetcode.com/problems/next-greater-element-i/
+  Note     : Same monotonic stack pattern. Reinforcement.
+  Status   : [ ]
+
+DAY 40
+  Topic    : Queue — BFS intro (we'll use this more in graphs)
+  Problem  : Number of Recent Calls
+  Link     : https://leetcode.com/problems/number-of-recent-calls/
+  Note     : Simple queue simulation problem
+  Status   : [ ]
+
+DAY 41
+  Topic    : Stack — Largest Rectangle in Histogram
+  Problem  : Largest Rectangle in Histogram
+  Link     : https://leetcode.com/problems/largest-rectangle-in-histogram/
+  Note     : Hard but very commonly asked. If too stuck, see solution and revisit in 3 days.
+  Status   : [ ]
+
+DAY 42 (Sunday) — REVISION DAY
+  Revisit  : All Stack/Queue problems
+  Focus    : Make sure you can code monotonic stack without any reference
+
+
+WEEK 7 — HashMaps & HashSets
+------------------------------
+
+DAY 43
+  Topic    : HashMap concept in C++ (unordered_map, unordered_set)
+  Problem  : Two Sum (revisit — now code it optimally from memory)
+  Link     : https://leetcode.com/problems/two-sum/
+  Note     : You've seen this. Solve in under 10 mins.
+  Status   : [ ]
+
+DAY 44
+  Topic    : HashMap — Frequency counting
+  Problem  : Top K Frequent Elements
+  Link     : https://leetcode.com/problems/top-k-frequent-elements/
+  Note     : Frequency map + sorting or bucket sort
+  Status   : [ ]
+
+DAY 45
+  Topic    : HashMap — Subarray Sum
+  Problem  : Subarray Sum Equals K
+  Link     : https://leetcode.com/problems/subarray-sum-equals-k/
+  Note     : Prefix sum + hashmap combo. Beautiful problem.
+  Status   : [ ]
+
+DAY 46
+  Topic    : HashSet — Contains Duplicate
+  Problem  : Contains Duplicate
+  Link     : https://leetcode.com/problems/contains-duplicate/
+  Note     : Simple. Solve in 5 mins. Then solve Contains Duplicate II as bonus.
+  Status   : [ ]
+
+DAY 47
+  Topic    : HashMap — Longest Consecutive Sequence
+  Problem  : Longest Consecutive Sequence
+  Link     : https://leetcode.com/problems/longest-consecutive-sequence/
+  Note     : HashSet trick. Only start counting from the beginning of a sequence.
+  Status   : [ ]
+
+DAY 48
+  Topic    : HashMap — 4Sum II
+  Problem  : 4Sum II
+  Link     : https://leetcode.com/problems/4sum-ii/
+  Note     : Split into two pairs. HashMap each pair's sums.
+  Status   : [ ]
+
+DAY 49 (Sunday) — REVISION DAY
+  Revisit  : Hashmap problems
+  Milestone: You now know Arrays, Strings, Binary Search, LL, Stack, Queue, HashMap.
+             That is MORE than half of what most easy/medium interviews test. Seriously.
+
+
+WEEK 8 — MONTH 2 REVISION WEEK
+---------------------------------
+
+DAY 50
+  Revise   : Linked List — re-solve Reverse LL + Cycle Detection from memory
+  Status   : [ ]
+
+DAY 51
+  Revise   : Stack — re-solve Valid Parentheses + Daily Temperatures
+  Status   : [ ]
+
+DAY 52
+  Revise   : HashMap — re-solve Subarray Sum Equals K + Top K Frequent
+  Status   : [ ]
+
+DAY 53
+  Mixed    : Solve 1 new mixed problem: 3Sum
+  Link     : https://leetcode.com/problems/3sum/
+  Note     : Sort + Two pointer. Don't rush. This is a classic.
+  Status   : [ ]
+
+DAY 54
+  Mixed    : Product of Array Except Self
+  Link     : https://leetcode.com/problems/product-of-array-except-self/
+  Note     : No division allowed. Prefix + Suffix product trick.
+  Status   : [ ]
+
+DAY 55
+  Mixed    : Trapping Rain Water
+  Link     : https://leetcode.com/problems/trapping-rain-water/
+  Note     : Hard problem but very famous. Amazon asks this. Two pointer approach.
+  Status   : [ ]
+
+DAY 56 (Sunday) — REVISION DAY
+  Grand Revision: Month 2 complete. Go through ALL problems you marked [SAW SOLUTION]
+                  and re-solve them today.
+
+
+================================================================================
+                         MONTH 3 — RECURSION + TREES
+                  "This will hurt. That's how you know it's working."
+================================================================================
+
+WEEK 9 — Recursion
+--------------------
+
+DAY 57
+  Topic    : Recursion — What is it? Base case, recursive case
+  Watch    : Striver Recursion video 1
+  Problem  : Factorial, Fibonacci (write both from scratch in C++)
+  Note     : No LeetCode today. Just understand the call stack.
+  Status   : [ ]
+
+DAY 58
+  Topic    : Recursion — Subsets
+  Problem  : Subsets
+  Link     : https://leetcode.com/problems/subsets/
+  Note     : Draw the recursion tree. Every problem becomes clear with the tree.
+  Status   : [ ]
+
+DAY 59
+  Topic    : Recursion — Permutations
+  Problem  : Permutations
+  Link     : https://leetcode.com/problems/permutations/
+  Note     : Swap-based recursion. Or use visited array approach.
+  Status   : [ ]
+
+DAY 60
+  Topic    : Recursion — Combination Sum
+  Problem  : Combination Sum
+  Link     : https://leetcode.com/problems/combination-sum/
+  Note     : Include or exclude pattern. Classic backtracking intro.
+  Status   : [ ]
+
+DAY 61
+  Topic    : Recursion — Word Search
+  Problem  : Word Search
+  Link     : https://leetcode.com/problems/word-search/
+  Note     : Backtracking on 2D grid. Mark visited, recurse, unmark.
+  Status   : [ ]
+
+DAY 62
+  Topic    : Recursion — Letter Combinations of Phone Number
+  Problem  : Letter Combinations of a Phone Number
+  Link     : https://leetcode.com/problems/letter-combinations-of-a-phone-number/
+  Note     : Standard backtracking structure
+  Status   : [ ]
+
+DAY 63 (Sunday) — REVISION DAY
+  Recursion is hard. Re-solve subsets and permutations from scratch.
+  If you can do these without help — recursion has clicked for you.
+
+
+WEEK 10 — Binary Trees
+------------------------
+
+DAY 64
+  Topic    : Tree — Node structure, BFS vs DFS concept
+  Watch    : Striver Tree playlist — video 1
+  Problem  : Build a binary tree manually in C++. Insert and print.
+  Status   : [ ]
+
+DAY 65
+  Topic    : Tree — Inorder, Preorder, Postorder traversal
+  Problem  : Binary Tree Inorder Traversal
+  Link     : https://leetcode.com/problems/binary-tree-inorder-traversal/
+  Note     : Solve recursively first. Then iteratively. Both are asked in interviews.
+  Status   : [ ]
+
+DAY 66
+  Topic    : Tree — Level Order Traversal (BFS)
+  Problem  : Binary Tree Level Order Traversal
+  Link     : https://leetcode.com/problems/binary-tree-level-order-traversal/
+  Note     : BFS with queue. Very commonly asked. Amazon loves level order.
+  Status   : [ ]
+
+DAY 67
+  Topic    : Tree — Maximum Depth
+  Problem  : Maximum Depth of Binary Tree
+  Link     : https://leetcode.com/problems/maximum-depth-of-binary-tree/
+  Note     : Simple recursion. max(left depth, right depth) + 1
+  Status   : [ ]
+
+DAY 68
+  Topic    : Tree — Diameter of Binary Tree
+  Problem  : Diameter of Binary Tree
+  Link     : https://leetcode.com/problems/diameter-of-binary-tree/
+  Note     : At each node — left height + right height = diameter through that node
+  Status   : [ ]
+
+DAY 69
+  Topic    : Tree — Same Tree, Symmetric Tree
+  Problem  : Symmetric Tree
+  Link     : https://leetcode.com/problems/symmetric-tree/
+  Note     : Mirror recursion. Elegant.
+  Status   : [ ]
+
+DAY 70 (Sunday) — REVISION DAY
+  Revisit  : Level Order + Diameter. These two come up the most.
+
+
+WEEK 11 — Binary Search Tree (BST)
+-------------------------------------
+
+DAY 71
+  Topic    : BST — Property (left < root < right), Search
+  Problem  : Search in a Binary Search Tree
+  Link     : https://leetcode.com/problems/search-in-a-binary-search-tree/
+  Note     : Understand why BST search is O(log n) average case
+  Status   : [ ]
+
+DAY 72
+  Topic    : BST — Validate BST
+  Problem  : Validate Binary Search Tree
+  Link     : https://leetcode.com/problems/validate-binary-search-tree/
+  Note     : Don't just compare with parent. Pass min/max bounds down recursively.
+  Status   : [ ]
+
+DAY 73
+  Topic    : BST — Lowest Common Ancestor
+  Problem  : Lowest Common Ancestor of a Binary Search Tree
+  Link     : https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/
+  Note     : If both nodes are less than root — go left. If both greater — go right.
+  Status   : [ ]
+
+DAY 74
+  Topic    : BST — Kth Smallest Element
+  Problem  : Kth Smallest Element in a BST
+  Link     : https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+  Note     : Inorder traversal of BST gives sorted order. Use that.
+  Status   : [ ]
+
+DAY 75
+  Topic    : Tree — Path Sum
+  Problem  : Path Sum II
+  Link     : https://leetcode.com/problems/path-sum-ii/
+  Note     : Backtracking on tree. Add to path, recurse, remove from path.
+  Status   : [ ]
+
+DAY 76
+  Topic    : Tree — Binary Tree Maximum Path Sum
+  Problem  : Binary Tree Maximum Path Sum
+  Link     : https://leetcode.com/problems/binary-tree-maximum-path-sum/
+  Note     : Hard. At each node: max path through node = node + max(left,0) + max(right,0)
+  Status   : [ ]
+
+DAY 77 (Sunday) — REVISION DAY
+  Revisit  : Validate BST + LCA + Max Path Sum
+  Milestone: You now know Recursion + Trees. This is a HUGE milestone.
+
+
+WEEK 12 — Month 3 Revision
+-----------------------------
+
+DAY 78
+  Mixed Trees: Right Side View
+  Link     : https://leetcode.com/problems/binary-tree-right-side-view/
+  Note     : BFS — last node at each level
+  Status   : [ ]
+
+DAY 79
+  Mixed    : Construct Binary Tree from Preorder and Inorder
+  Link     : https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
+  Note     : Frequently asked in Amazon. Take time to understand.
+  Status   : [ ]
+
+DAY 80
+  Recursion revisit: N-Queens
+  Link     : https://leetcode.com/problems/n-queens/
+  Note     : Hard backtracking. If fully stuck — see solution. Then redo in 3 days.
+  Status   : [ ]
+
+DAY 81-83
+  Revisit all problems marked [SAW SOLUTION] from Month 3. Re-solve them.
+  Status   : [ ]
+
+DAY 84 (Sunday) — REVISION DAY + REST
+  You've done 3 months. Take the evening off. Seriously. You earned it.
+
+
+================================================================================
+                   MONTH 4 — GRAPHS + TWO POINTERS + SLIDING WINDOW
+                           "Patterns start connecting now."
+================================================================================
+
+WEEK 13 — Graph Basics
+------------------------
+
+DAY 85
+  Topic    : Graph — Types, Adjacency List representation in C++
+  Watch    : Striver Graph playlist — video 1, 2
+  Task     : Build a graph in C++ using vector<vector<int>>. No LeetCode today.
+  Status   : [ ]
+
+DAY 86
+  Topic    : Graph — BFS traversal
+  Problem  : Number of Islands
+  Link     : https://leetcode.com/problems/number-of-islands/
+  Note     : BFS/DFS on 2D grid. Flood fill pattern. Amazon's favourite.
+  Status   : [ ]
+
+DAY 87
+  Topic    : Graph — DFS traversal
+  Problem  : Flood Fill
+  Link     : https://leetcode.com/problems/flood-fill/
+  Note     : DFS on grid. Simpler than it looks.
+  Status   : [ ]
+
+DAY 88
+  Topic    : Graph — Connected Components
+  Problem  : Number of Connected Components in an Undirected Graph
+  Link     : https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/
+  Note     : DFS from each unvisited node. Count how many times you start a fresh DFS.
+  Status   : [ ]
+
+DAY 89
+  Topic    : Graph — Rotten Oranges (Multi-source BFS)
+  Problem  : Rotting Oranges
+  Link     : https://leetcode.com/problems/rotting-oranges/
+  Note     : BFS from multiple starting points simultaneously. Clean pattern.
+  Status   : [ ]
+
+DAY 90
+  Topic    : Graph — Shortest Path (BFS based)
+  Problem  : Shortest Path in Binary Matrix
+  Link     : https://leetcode.com/problems/shortest-path-in-binary-matrix/
+  Note     : BFS always gives shortest path in unweighted graphs. Remember this rule.
+  Status   : [ ]
+
+DAY 91 (Sunday) — REVISION DAY
+  Revisit  : Number of Islands + Rotten Oranges
+  Key Rule to memorize: BFS = shortest path, DFS = connected components/paths
+
+
+WEEK 14 — Graph Problems + Cycle Detection
+--------------------------------------------
+
+DAY 92
+  Topic    : Graph — Cycle Detection in Undirected Graph
+  Problem  : Graph Valid Tree
+  Link     : https://leetcode.com/problems/graph-valid-tree/
+  Note     : DFS with parent tracking. No back edge = no cycle.
+  Status   : [ ]
+
+DAY 93
+  Topic    : Graph — Topological Sort (BFS — Kahn's Algorithm)
+  Problem  : Course Schedule
+  Link     : https://leetcode.com/problems/course-schedule/
+  Note     : Detect cycle in directed graph. If topo sort possible = no cycle.
+  Status   : [ ]
+
+DAY 94
+  Topic    : Graph — Topological Sort ordering
+  Problem  : Course Schedule II
+  Link     : https://leetcode.com/problems/course-schedule-ii/
+  Note     : Same as above but return the actual order.
+  Status   : [ ]
+
+DAY 95
+  Topic    : Graph — Clone Graph
+  Problem  : Clone Graph
+  Link     : https://leetcode.com/problems/clone-graph/
+  Note     : DFS/BFS with hashmap to track cloned nodes.
+  Status   : [ ]
+
+DAY 96
+  Topic    : Graph — Pacific Atlantic Water Flow
+  Problem  : Pacific Atlantic Water Flow
+  Link     : https://leetcode.com/problems/pacific-atlantic-water-flow/
+  Note     : Reverse BFS from both oceans. Find intersection.
+  Status   : [ ]
+
+DAY 97
+  Topic    : Graph — Word Ladder
+  Problem  : Word Ladder
+  Link     : https://leetcode.com/problems/word-ladder/
+  Note     : BFS on implicit graph. Commonly asked in top companies.
+  Status   : [ ]
+
+DAY 98 (Sunday) — REVISION DAY
+  Revisit  : Course Schedule + Word Ladder (both are frequently asked by Amazon)
+
+
+WEEK 15 — Two Pointers & Sliding Window Deep Dive
+---------------------------------------------------
+
+DAY 99
+  Topic    : Two Pointers — Remove Duplicates
+  Problem  : Remove Duplicates from Sorted Array
+  Link     : https://leetcode.com/problems/remove-duplicates-from-sorted-array/
+  Note     : Classic two pointer. Slow and fast pointer on array.
+  Status   : [ ]
+
+DAY 100
+  Milestone: You've made it to Day 100. You are not the same person who started.
+
+  Topic    : Two Pointers — 3Sum (revisit)
+  Problem  : 3Sum
+  Link     : https://leetcode.com/problems/3sum/
+  Note     : If you solved this earlier — solve it from scratch in under 15 mins.
+  Status   : [ ]
+
+DAY 101
+  Topic    : Sliding Window — Max Sum Subarray of size K
+  Problem  : Maximum Average Subarray I
+  Link     : https://leetcode.com/problems/maximum-average-subarray-i/
+  Note     : Fixed window size sliding window. Foundation.
+  Status   : [ ]
+
+DAY 102
+  Topic    : Sliding Window — Variable window
+  Problem  : Longest Subarray of 1s After Deleting One Element
+  Link     : https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/
+  Note     : Shrink window when condition breaks.
+  Status   : [ ]
+
+DAY 103
+  Topic    : Sliding Window — Character replacement
+  Problem  : Longest Repeating Character Replacement
+  Link     : https://leetcode.com/problems/longest-repeating-character-replacement/
+  Note     : Medium. Frequency of most common char in window. Think hard before solution.
+  Status   : [ ]
+
+DAY 104
+  Topic    : Two Pointers — Squares of Sorted Array
+  Problem  : Squares of a Sorted Array
+  Link     : https://leetcode.com/problems/squares-of-a-sorted-array/
+  Note     : Two pointer from both ends. Fill result from right.
+  Status   : [ ]
+
+DAY 105 (Sunday) — REVISION DAY
+  Revisit  : Longest Substring Without Repeating + Character Replacement
+  Pattern note: Every sliding window problem has: expand right, check condition, shrink left.
+
+
+WEEK 16 — Month 4 Revision
+-----------------------------
+
+DAY 106-111
+  Mixed problem set — solve 1 per day from any topic you feel weak on:
+  - Merge Intervals: https://leetcode.com/problems/merge-intervals/
+  - Jump Game: https://leetcode.com/problems/jump-game/
+  - Spiral Matrix: https://leetcode.com/problems/spiral-matrix/
+  - Set Matrix Zeroes: https://leetcode.com/problems/set-matrix-zeroes/
+  - Max Points on a Line: https://leetcode.com/problems/max-points-on-a-line/
+  - Minimum Number of Arrows: https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/
+  Status   : [ ]
+
+DAY 112 (Sunday) — REVISION DAY + REFLECTION
+  You are now 4 months in. You know:
+  Arrays / Binary Search / Strings / Linked List / Stack / Queue /
+  HashMap / Recursion / Trees / Graphs / Two Pointers / Sliding Window
+  That is interview-ready for most product companies. Month 5 is DP — the final boss.
+
+
+================================================================================
+                    MONTH 5 — DYNAMIC PROGRAMMING (DP)
+                     "The final boss. Slow down. Don't rush."
+================================================================================
+
+IMPORTANT NOTE ON DP
+---------------------
+DP is NOT about memorizing solutions. It's about recognizing:
+  1. Is there overlapping subproblems? (same subproblem solved multiple times)
+  2. Is there optimal substructure? (optimal solution built from optimal sub-solutions)
+If yes to both — DP applies.
+
+APPROACH FOR EVERY DP PROBLEM:
+  Step 1: Define what dp[i] means in plain English
+  Step 2: Write the recurrence relation
+  Step 3: Code top-down (recursion + memoization) first
+  Step 4: Optimize to bottom-up if needed
+
+
+WEEK 17 — 1D DP
+-----------------
+
+DAY 113
+  Topic    : DP intro — Fibonacci (top-down vs bottom-up)
+  Watch    : Striver DP playlist — video 1
+  Task     : Code Fibonacci 3 ways: plain recursion, memoization, tabulation
+  Status   : [ ]
+
+DAY 114
+  Topic    : 1D DP — Climbing Stairs
+  Problem  : Climbing Stairs
+  Link     : https://leetcode.com/problems/climbing-stairs/
+  Note     : dp[i] = dp[i-1] + dp[i-2]. It's Fibonacci in disguise.
+  Status   : [ ]
+
+DAY 115
+  Topic    : 1D DP — House Robber
+  Problem  : House Robber
+  Link     : https://leetcode.com/problems/house-robber/
+  Note     : dp[i] = max(rob current + dp[i-2], skip current = dp[i-1])
+  Status   : [ ]
+
+DAY 116
+  Topic    : 1D DP — House Robber II (circular)
+  Problem  : House Robber II
+  Link     : https://leetcode.com/problems/house-robber-ii/
+  Note     : Run house robber twice — once excluding first, once excluding last.
+  Status   : [ ]
+
+DAY 117
+  Topic    : 1D DP — Coin Change
+  Problem  : Coin Change
+  Link     : https://leetcode.com/problems/coin-change/
+  Note     : Classic DP. dp[amount] = min coins to make that amount.
+  Status   : [ ]
+
+DAY 118
+  Topic    : 1D DP — Word Break
+  Problem  : Word Break
+  Link     : https://leetcode.com/problems/word-break/
+  Note     : dp[i] = can we form substring s[0..i] using dictionary?
+  Status   : [ ]
+
+DAY 119 (Sunday) — REVISION DAY
+  Revisit  : Coin Change + Word Break. These are must-know for Amazon.
+
+
+WEEK 18 — 2D DP
+-----------------
+
+DAY 120
+  Topic    : 2D DP — Unique Paths
+  Problem  : Unique Paths
+  Link     : https://leetcode.com/problems/unique-paths/
+  Note     : dp[i][j] = paths to reach that cell = dp[i-1][j] + dp[i][j-1]
+  Status   : [ ]
+
+DAY 121
+  Topic    : 2D DP — Minimum Path Sum
+  Problem  : Minimum Path Sum
+  Link     : https://leetcode.com/problems/minimum-path-sum/
+  Note     : Same structure as unique paths but track sum.
+  Status   : [ ]
+
+DAY 122
+  Topic    : 2D DP — Longest Common Subsequence (LCS)
+  Problem  : Longest Common Subsequence
+  Link     : https://leetcode.com/problems/longest-common-subsequence/
+  Note     : THE most important 2D DP. Understand this deeply.
+  Status   : [ ]
+
+DAY 123
+  Topic    : 2D DP — Edit Distance
+  Problem  : Edit Distance
+  Link     : https://leetcode.com/problems/edit-distance/
+  Note     : Built on LCS concept. Amazon asks this very frequently.
+  Status   : [ ]
+
+DAY 124
+  Topic    : 2D DP — 0/1 Knapsack
+  Watch    : Any knapsack video on YouTube (Aditya Verma is great for this)
+  Problem  : Partition Equal Subset Sum
+  Link     : https://leetcode.com/problems/partition-equal-subset-sum/
+  Note     : Knapsack in disguise. Can we select items summing to target?
+  Status   : [ ]
+
+DAY 125
+  Topic    : 2D DP — Target Sum
+  Problem  : Target Sum
+  Link     : https://leetcode.com/problems/target-sum/
+  Note     : Assign + or - to each number. Count ways to reach target.
+  Status   : [ ]
+
+DAY 126 (Sunday) — REVISION DAY
+  Revisit  : LCS + Edit Distance. These two are the pillars of string DP.
+
+
+WEEK 19 — More DP + Famous Problems
+--------------------------------------
+
+DAY 127
+  Topic    : DP — Longest Increasing Subsequence (LIS)
+  Problem  : Longest Increasing Subsequence
+  Link     : https://leetcode.com/problems/longest-increasing-subsequence/
+  Note     : dp[i] = LIS ending at index i. O(n²) first, then O(n log n) with patience sort.
+  Status   : [ ]
+
+DAY 128
+  Topic    : DP — Jump Game II
+  Problem  : Jump Game II
+  Link     : https://leetcode.com/problems/jump-game-ii/
+  Note     : Greedy/DP. Minimum jumps to reach end.
+  Status   : [ ]
+
+DAY 129
+  Topic    : DP — Burst Balloons
+  Problem  : Burst Balloons
+  Link     : https://leetcode.com/problems/burst-balloons/
+  Note     : Hard. Interval DP. Don't panic if you see solution. Revisit in 3 days.
+  Status   : [ ]
+
+DAY 130
+  Topic    : DP — Palindromic Substrings
+  Problem  : Palindromic Substrings
+  Link     : https://leetcode.com/problems/palindromic-substrings/
+  Note     : Expand around center approach. Or DP.
+  Status   : [ ]
+
+DAY 131
+  Topic    : DP — Longest Palindromic Subsequence
+  Problem  : Longest Palindromic Subsequence
+  Link     : https://leetcode.com/problems/longest-palindromic-subsequence/
+  Note     : LCS of string with its reverse. Beautiful connection.
+  Status   : [ ]
+
+DAY 132
+  Topic    : DP — Decode Ways
+  Problem  : Decode Ways
+  Link     : https://leetcode.com/problems/decode-ways/
+  Note     : 1D DP. Check 1-digit and 2-digit valid decodings at each step.
+  Status   : [ ]
+
+DAY 133 (Sunday) — REVISION DAY
+  Revisit  : LIS + Coin Change + Edit Distance
+  DP Reflection: Can you now identify when a problem needs DP?
+
+
+WEEK 20 — Month 5 Revision
+-----------------------------
+
+DAY 134-139
+  Re-solve ALL problems from Month 5 that you marked [SAW SOLUTION] or [HINT USED]
+  These are your weak points. Give them attention now.
+  Status   : [ ]
+
+DAY 140 (Sunday)
+  Milestone: 5 months done. You know everything needed to crack product company interviews.
+             Month 6 is not about learning. It's about PERFORMING.
+
+
+================================================================================
+                     MONTH 6 — INTERVIEW MODE
+                   "Stop learning. Start performing."
+================================================================================
+
+RULES FOR MONTH 6
+------------------
+  - No new concepts. Only practice and mock interviews.
+  - Solve problems with a timer — 20 mins per easy, 35 mins per medium
+  - Solve Amazon-tagged problems on LeetCode
+  - Give at least 2 mock interviews per week (Pramp.com — it's free)
+  - Start applying to companies from Week 23 onwards
+
+
+WEEK 21 — LeetCode Mixed Mediums
+----------------------------------
+
+Solve 2 problems per day (1 in morning session, 1 at night if possible)
+Focus: mixed topics — whatever comes up on LeetCode's random
+
+Recommended list:
+  - Spiral Matrix II
+  - Random Pick with Weight
+  - LRU Cache (https://leetcode.com/problems/lru-cache/) — MUST KNOW
+  - Design Twitter
+  - Find Median from Data Stream
+  - Sliding Window Maximum
+  - Minimum Window Substring (revisit)
+  - Alien Dictionary
+  Status   : [ ]
+
+
+WEEK 22 — Amazon Tagged Questions
+------------------------------------
+
+Go to LeetCode -> Problems -> Filter by Company: Amazon
+Solve 2 per day. Priority order:
+  1. Two Sum variants
+  2. Number of Islands
+  3. LRU Cache
+  4. Merge Intervals
+  5. Word Ladder
+  6. Trapping Rain Water
+  7. Koko Eating Bananas
+  8. Meeting Rooms II (https://leetcode.com/problems/meeting-rooms-ii/)
+  9. Top K Frequent Elements
+  10. K Closest Points to Origin
+  Status   : [ ]
+
+
+WEEK 23 — Mock Interviews + Apply
+-----------------------------------
+
+DAY 155-160
+  - Pramp.com — do 1 mock every 2 days (free, matches you with a peer)
+  - During mock: think out loud, explain your approach before coding
+  - After each mock: note what you fumbled on. Practice that.
+  - START APPLYING: Amazon, Flipkart, Swiggy, Zepto, Meesho, Atlassian
+  Status   : [ ]
+
+
+WEEK 24 — Final Polish
+------------------------
+
+DAY 161-166
+  - Go through your RETRY LIST from the top of this file
+  - Re-solve every single problem you marked as weak
+  - Prep behavioral questions (Amazon leadership principles — Google them)
+  - System design basics: read about Load Balancer, Database sharding, Caching
+  Status   : [ ]
+
+DAY 167 (Sunday) — Final Day
+  You started this journey. You showed up every day (or almost).
+  You are ready. Go apply. You belong there.
+
+
+================================================================================
+                           QUICK REFERENCE SHEET
+================================================================================
+
+PATTERNS TO RECOGNIZE INSTANTLY
+----------------------------------
+  Sliding Window    =>  "longest/shortest subarray/substring with condition"
+  Two Pointers      =>  "sorted array, pairs, remove duplicates"
+  Binary Search     =>  "sorted input, find element, minimize/maximize answer"
+  BFS               =>  "shortest path, level by level, minimum steps"
+  DFS               =>  "all paths, connected components, cycle detection"
+  Backtracking      =>  "all combinations, permutations, subsets"
+  DP                =>  "count ways, min/max value, overlapping subproblems"
+  Monotonic Stack   =>  "next greater/smaller element, histogram"
+  Prefix Sum        =>  "range sum queries, subarray sum"
+  Topological Sort  =>  "dependency ordering, course schedule"
+
+COMPLEXITY CHEAT SHEET
+------------------------
+  O(1)        =>  Hashmap lookup, array index access
+  O(log n)    =>  Binary Search, Heap operations
+  O(n)        =>  Single loop, BFS/DFS
+  O(n log n)  =>  Sorting, merge sort
+  O(n²)       =>  Nested loops, brute force
+  O(2^n)      =>  Subsets, recursion without memoization
+  O(n!)       =>  Permutations
+
+RESOURCES
+----------
+  Problems    :  https://leetcode.com
+  Sheet       :  Striver's A2Z DSA Sheet (search on Google)
+  Videos      :  Striver (TakeUForward on YouTube)
+  Videos      :  NeetCode on YouTube
+  Theory      :  Abdul Bari on YouTube
+  Mock        :  https://pramp.com (free peer mock interviews)
+
+================================================================================
+                  YOU STARTED. THAT ALREADY PUTS YOU AHEAD OF MOST.
+                              NOW DON'T STOP. 💪
+================================================================================
